@@ -1,0 +1,90 @@
+# ==========================================
+# FLUTTER / DART
+# ==========================================
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Flutter generated files
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ==========================================
+# IDE
+# ==========================================
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keep VS Code project settings if needed
+# .vscode/
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environment
+ai/.venv/
+
+# ==========================================
+# AI DATASETS
+# ==========================================
+
+# Original downloaded dataset
+ai/dataset/
+
+# Prepared training/validation/testing datasets
+ai/waste_data/
+ai/e_waste_data/
+
+# ==========================================
+# AI MODEL FILES
+# ==========================================
+
+# Trained model files
+ai/models/
+
+# ==========================================
+# YOLO GENERATED FILES
+# ==========================================
+
+runs/
+yolo26n.pt
+
+# ==========================================
+# MISCELLANEOUS
+# ==========================================
+
+*.class
+*.log
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ==========================================
+# SYMBOLICATION / OBFUSCATION
+# ==========================================
+
+app.*.symbols
+app.*.map.json
